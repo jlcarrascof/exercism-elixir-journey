@@ -1,3 +1,4 @@
+# Escribe el código aquí
 numbers = {10, 20, 30, 40, 50}
 numbers.discard(35)
 print(numbers)
