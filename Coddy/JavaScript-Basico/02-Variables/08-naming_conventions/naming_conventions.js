@@ -1,0 +1,11 @@
+let userName = "John"; 
+// let 2ndUser = "Jane"; // comienza con número
+// let last_login_time = "2025-01-01"; // snake_case en lugar de camelCase
+let $totalSales = 1000; 
+// let user-name = "Mike"; // contiene guión
+let productID = 12345; 
+// let var = "reserved"; // palabra clave reservada
+let itemPrice$ = 25.99; 
+let _isLoggedIn = true;
+// let days OfWeek = 7; // contiene espacio
+// let special&Offer = false; // contiene carácter especial &
