@@ -1,6 +1,5 @@
 # Leer la entrada
 number = gets.chomp.to_i
-divisor = gets.chomp.to_i
 
 # TODO: Crear un método llamado check_divisible que reciba dos argumentos:
 # number y divisor. Devolver true si number es divisible por divisor, de lo contrario false.
@@ -8,5 +7,20 @@ def check_divisible(number, divisor)
   number % divisor == 0
 end
 
-# Llamar a tu método e imprimir el resultado
-puts check_divisible(number, divisor)
+# TODO: Crear un método llamado fizzbuzz que reciba un argumento n.
+# Devolver "FizzBuzz" si n es divisible por 3 y 5, "Fizz" si es divisible solo por 3,
+# "Buzz" si es divisible solo por 5, o el número como cadena si nada aplica.
+def fizzbuzz(n)
+  if check_divisible(n, 3) && check_divisible(n, 5)
+    "FizzBuzz"
+  elsif check_divisible(n, 3)
+    "Fizz"
+  elsif check_divisible(n, 5)
+    "Buzz"
+  else
+    n.to_s
+  end
+end
+
+# Llamar a tu método fizzbuzz e imprimir el resultado
+puts fizzbuzz(number)
