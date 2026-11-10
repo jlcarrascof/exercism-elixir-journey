@@ -7,7 +7,7 @@ const nota = args.slice(1).join(' ');
 if (action === 'add') {
     console.log('Adding: ' + nota);
 } else if (action === 'list') {
-    console.log('No notes yet.');
+    console.log('No notes yet');
 } else {
     console.log('Unknown command: ' + action);
 }
