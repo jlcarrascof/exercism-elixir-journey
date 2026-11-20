@@ -15,6 +15,7 @@
 | 9 | Solidity | 2026-11-14 | 2026-11-16 | Cap. 01 (3 desafíos) |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-11-17 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos creado vacío |
 | 11 | React | 2026-11-14 | 2026-11-18 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes creado vacío |
+| 12 | C-Basico | 2026-11-20 | 2026-11-20 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables creado vacío |
 
 **Notas:**
 - HTML y CSS-Basico: sin actividad desde octubre de 2026.
