@@ -4,7 +4,7 @@
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
-| 1 | Go-Basico | 2026-09-26 | 2026-11-18 | Capítulo 10 (Arrays): 01, 02 |
+| 1 | Go-Basico | 2026-09-26 | 2026-11-18 | Capítulo 10 (Arrays): 6 desafíos completados, Cap. 11 Slices creado vacío |
 | 2 | HTML | 2026-10-23 | 2026-10-23 | Unidad 1 completada |
 | 3 | CSS-Basico | 2026-10-25 | 2026-10-25 | Introducción completada |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-08 | Unidad 01 y 02 completadas |
@@ -17,6 +17,5 @@
 | 11 | React | 2026-11-14 | 2026-11-18 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes creado vacío |
 
 **Notas:**
-- Más antiguo sin actividad reciente: Go-Basico (último commit 2026-10-09, antes de hoy).
 - HTML y CSS-Basico: sin actividad desde octubre de 2026.
 - React: curso más activo recientemente (último commit 2026-11-18).
