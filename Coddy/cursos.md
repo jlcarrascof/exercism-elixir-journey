@@ -6,7 +6,7 @@
 |---|-----------------|----------------------|---------------------|--------|
 | 1 | Go-Basico | 2026-09-26 | 2026-11-18 | Capítulo 10 (Arrays): 6 desafíos completados, Cap. 11 Slices creado vacío |
 | 2 | HTML | 2026-10-23 | 2026-11-20 | Capítulo 02 (Texto y formato) completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas creado vacío |
-| 3 | CSS-Basico | 2026-10-25 | 2026-10-25 | Introducción completada |
+| 3 | CSS-Basico | 2026-10-25 | 2026-11-24 | Introducción completada, Cap. 02 Cómo añadir CSS creado vacío |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-08 | Unidad 01 y 02 completadas |
 | 5 | Rust-Basico | 2026-11-10 | 2026-11-10 | Unidad 01 (4 desafíos) |
 | 6 | Ruby-Basico | 2026-09-26 | 2026-11-11 | Capítulo 11 Arrays (7 desafíos), Cap. 12 creado vacío |
