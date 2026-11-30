@@ -1,6 +1,6 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-11-28
+Última actualización: 2026-11-29
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
@@ -8,7 +8,7 @@
 | 2 | HTML | 2026-10-23 | 2026-11-20 | Capítulo 02 (Texto y formato) completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas creado vacío |
 | 3 | CSS-Basico | 2026-10-25 | 2026-11-25 | Capítulo 02 (Cómo añadir CSS) completado (7 desafíos), Cap. 03 Selectores básicos creado vacío |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-28 | Capítulos 01, 02 y 03 (Operadores básicos, 8 desafíos con trofeo) completados. Cap. 04 Operadores de comparación y lógicos creado |
-| 5 | Rust-Basico | 2026-11-10 | 2026-11-10 | Unidad 01 (4 desafíos) |
+| 5 | Rust-Basico | 2026-11-10 | 2026-11-29 | Capítulo 01 (4 desafíos), Capítulo 02 (Variables Parte 1, 5 desafíos con trofeo) completados. Cap. 03 Variables Parte 2 creado |
 | 6 | Ruby-Basico | 2026-09-26 | 2026-11-11 | Capítulo 11 Arrays (7 desafíos), Cap. 12 creado vacío |
 | 7 | Python-Intermedio | 2026-09-26 | 2026-11-22 | Capítulo 11 (Funciones avanzadas) completado (11 desafíos con trofeo), Cap. 12 Manejo básico de errores creado vacío |
 | 8 | JavaScript-Basico | 2026-11-05 | 2026-11-24 | Capítulo 05 (Toma de decisiones) completado (7 desafíos con trofeo), Cap. 06 E/S Básica creado vacío |
