@@ -1,0 +1,5 @@
+{
+    "solidity.linter": "",
+    "solidity.compileUsingRemoteVersion": "none",
+    "solidity.enabledAsYouTypeCompilationErrorCheck": false
+}
