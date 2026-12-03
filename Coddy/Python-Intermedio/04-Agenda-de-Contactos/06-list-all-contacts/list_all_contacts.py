@@ -1,0 +1,75 @@
+def display_menu():
+    print("Contact Book Menu:")
+    print("1. Add Contact")
+    print("2. View Contact")
+    print("3. Edit Contact")
+    print("4. Delete Contact")
+    print("5. List All Contacts")
+    print("6. Exit")
+
+def add_contact(contact_book):
+    name = input()
+    phone = input()
+    email = input()
+    address = input()
+    
+    if name in contact_book:
+        print("Contact already exists!")
+    else:
+        contact_book[name] = {
+            "phone": phone,
+            "email": email,
+            "address": address
+        }
+        print("Contact added successfully!")
+
+def view_contact(contact_book):
+    name = input()
+    
+    if name in contact_book:
+        contact = contact_book[name]
+        print(f"Name: {name}")
+        print(f"Phone: {contact['phone']}")
+        print(f"Email: {contact['email']}")
+        print(f"Address: {contact['address']}")
+    else:
+        print("Contact not found!")
+
+def edit_contact(contact_book):
+    name = input()
+    
+    if name in contact_book:
+        new_phone = input()
+        new_email = input()
+        new_address = input()
+        
+        if new_phone:
+            contact_book[name]["phone"] = new_phone
+        if new_email:
+            contact_book[name]["email"] = new_email
+        if new_address:
+            contact_book[name]["address"] = new_address
+        
+        print("Contact updated successfully!")
+    else:
+        print("Contact not found!")
+
+def delete_contact(contact_book):
+    name = input()
+    
+    if name in contact_book:
+        del contact_book[name]
+        print("Contact deleted successfully!")
+    else:
+        print("Contact not found!")
+
+def list_all_contacts(contact_book):
+    if not contact_book:
+        print("No contacts available.")
+    else:
+        for name, contact in contact_book.items():
+            print(f"Name: {name}")
+            print(f"Phone: {contact['phone']}")
+            print(f"Email: {contact['email']}")
+            print(f"Address: {contact['address']}")
+            print()
