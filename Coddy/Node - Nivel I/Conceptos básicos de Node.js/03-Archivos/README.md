@@ -1,3 +1,3 @@
 # Node - Nivel I - 03-Archivos
 
-Capítulo pendiente de desafíos.
+Capítulo completado (6 desafíos con trofeo).
