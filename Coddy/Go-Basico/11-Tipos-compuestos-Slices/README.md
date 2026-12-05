@@ -1,3 +1,3 @@
 # Go-Basico - 11-Tipos-compuestos-Slices
 
-Capítulo pendiente de desafíos.
+Capítulo completado (9 desafíos con trofeo).
