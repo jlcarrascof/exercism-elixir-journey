@@ -1,20 +1,20 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-11-30
+Última actualización: 2026-12-06
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
-| 1 | Go-Basico | 2026-09-26 | 2026-11-18 | Capítulo 10 (Arrays): 6 desafíos completados, Cap. 11 Slices creado vacío |
+| 1 | Go-Basico | 2026-09-26 | 2026-12-04 | Capítulo 10 (Arrays): 6 desafíos completados, Cap. 11 Slices (9 desafíos con trofeo) completado, Cap. 12 Mapas creado vacío (0/10) |
 | 2 | HTML | 2026-10-23 | 2026-11-20 | Capítulo 02 (Texto y formato) completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas creado vacío |
 | 3 | CSS-Basico | 2026-10-25 | 2026-11-25 | Capítulo 02 (Cómo añadir CSS) completado (7 desafíos), Cap. 03 Selectores básicos creado vacío |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-28 | Capítulos 01, 02 y 03 (Operadores básicos, 8 desafíos con trofeo) completados. Cap. 04 Operadores de comparación y lógicos creado |
 | 5 | Rust-Basico | 2026-11-10 | 2026-11-29 | Capítulo 01 (4 desafíos), Capítulo 02 (Variables Parte 1, 5 desafíos con trofeo) completados. Cap. 03 Variables Parte 2 creado |
-| 6 | Ruby-Basico | 2026-09-26 | 2026-11-30 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados creado vacío |
+| 6 | Ruby-Basico | 2026-09-26 | 2026-12-06 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados completado (4 desafíos con trofeo): slicing con rangos, slicing con índices, operadores de arrays y método Include? Cap. 14 Hashes creado vacío (0/6) |
 | 7 | Python-Intermedio | 2026-09-26 | 2026-11-22 | Capítulo 11 (Funciones avanzadas) completado (11 desafíos con trofeo), Cap. 12 Manejo básico de errores creado vacío |
 | 8 | JavaScript-Basico | 2026-11-05 | 2026-11-24 | Capítulo 05 (Toma de decisiones) completado (7 desafíos con trofeo), Cap. 06 E/S Básica creado vacío |
 | 9 | Solidity | 2026-11-14 | 2026-12-01 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts |
-| 10 | Node - Nivel I | 2026-11-08 | 2026-11-17 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos creado vacío |
-| 11 | React | 2026-11-14 | 2026-11-18 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes creado vacío |
+| 10 | Node - Nivel I | 2026-11-08 | 2026-12-03 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo) completado, Cap. 04 Node asíncrono creado vacío (0/11) |
+| 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
 | 12 | C-Basico | 2026-11-20 | 2026-11-20 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables creado vacío |
 
 **Notas:**
