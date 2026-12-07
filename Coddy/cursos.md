@@ -9,7 +9,7 @@
 | 3 | CSS-Basico | 2026-10-25 | 2026-11-25 | Capítulo 02 (Cómo añadir CSS) completado (7 desafíos), Cap. 03 Selectores básicos creado vacío |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-28 | Capítulos 01, 02 y 03 (Operadores básicos, 8 desafíos con trofeo) completados. Cap. 04 Operadores de comparación y lógicos creado |
 | 5 | Rust-Basico | 2026-11-10 | 2026-11-29 | Capítulo 01 (4 desafíos), Capítulo 02 (Variables Parte 1, 5 desafíos con trofeo) completados. Cap. 03 Variables Parte 2 creado |
-| 6 | Ruby-Basico | 2026-09-26 | 2026-12-06 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados completado (4 desafíos con trofeo): slicing con rangos, slicing con índices, operadores de arrays y método Include? |
+| 6 | Ruby-Basico | 2026-09-26 | 2026-12-06 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados completado (4 desafíos con trofeo): slicing con rangos, slicing con índices, operadores de arrays y método Include? Cap. 14 Hashes creado vacío (0/6) |
 | 7 | Python-Intermedio | 2026-09-26 | 2026-11-22 | Capítulo 11 (Funciones avanzadas) completado (11 desafíos con trofeo), Cap. 12 Manejo básico de errores creado vacío |
 | 8 | JavaScript-Basico | 2026-11-05 | 2026-11-24 | Capítulo 05 (Toma de decisiones) completado (7 desafíos con trofeo), Cap. 06 E/S Básica creado vacío |
 | 9 | Solidity | 2026-11-14 | 2026-12-01 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts |
