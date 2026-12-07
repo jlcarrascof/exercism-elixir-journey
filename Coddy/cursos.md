@@ -1,6 +1,6 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-12-04
+Última actualización: 2026-12-06
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
@@ -14,7 +14,7 @@
 | 8 | JavaScript-Basico | 2026-11-05 | 2026-11-24 | Capítulo 05 (Toma de decisiones) completado (7 desafíos con trofeo), Cap. 06 E/S Básica creado vacío |
 | 9 | Solidity | 2026-11-14 | 2026-12-01 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-12-03 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo) completado, Cap. 04 Node asíncrono creado vacío (0/11) |
-| 11 | React | 2026-11-14 | 2026-11-18 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes creado vacío |
+| 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
 | 12 | C-Basico | 2026-11-20 | 2026-11-20 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables creado vacío |
 
 **Notas:**
