@@ -18,5 +18,6 @@
 | 12 | C-Basico | 2026-11-20 | 2026-11-20 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables creado vacío |
 
 **Notas:**
+- Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-02`.
 - HTML, CSS-Basico, JavaScript-Basico, Python-Intermedio y C-Basico actualizados activamente en noviembre de 2026.
 - JavaScript-Basico: Capítulo 05 completado con trofeo (2026-11-24).
