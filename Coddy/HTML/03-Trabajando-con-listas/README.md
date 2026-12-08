@@ -1,10 +1,10 @@
 # Capítulo 3: Trabajando con listas
 
-Capítulo creado vacío (0/4 desafíos).
+Capítulo completado (4/4 desafíos con trofeo).
 
 - Lista desordenada
 - Lista ordenada
 - Listas anidadas
 - Resumen - Listas
 
-Los desafíos de maestría se registrarán aparte de los 4 desafíos principales.
+3 desafíos de maestría completados.
