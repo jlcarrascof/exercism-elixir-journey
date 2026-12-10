@@ -15,7 +15,7 @@
 | 9 | Solidity | 2026-11-14 | 2026-12-01 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-12-03 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo) completado, Cap. 04 Node asíncrono creado vacío (0/11) |
 | 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
-| 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables en progreso (6/11 desafíos principales completados) |
+| 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables en progreso (8/11 desafíos principales completados) |
 
 **Notas:**
 - Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-02`.
