@@ -17,7 +17,7 @@
 | 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
 | 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables completado (11 desafíos principales y 3 de maestría), Cap. 03 Operadores creado vacío (0/9) |
 | 13 | TypeScript | 2026-12-10 | 2026-12-10 | Cap. 01 Primeros pasos con TS completado (5/5 temas, 100%); Cap. 02 Tipos fundamentales creado vacío (0/7) |
-| 14 | SQL | 2026-12-10 | 2026-12-10 | Cap. 01 Introducción completado (4/4 temas con trofeo, 4 queries); Cap. 02 Condiciones en progreso (2/7) |
+| 14 | SQL | 2026-12-10 | 2026-12-11 | Cap. 01 Introducción completado (4/4 temas con trofeo, 4 queries); Cap. 02 Condiciones en progreso (3/7) |
 | 15 | Ciberseguridad-Nivel-I | 2026-12-10 | 2026-12-11 | Cap. 01 La primera alerta en progreso (4/8 temas, 50%) |
 
 **Notas:**
