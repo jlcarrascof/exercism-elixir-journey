@@ -1,6 +1,6 @@
 # Capítulo 1: La primera alerta
 
-6/8 temas completados (75%). En progreso.
+7/8 temas completados (88%). En progreso.
 
 ## Temario
 
