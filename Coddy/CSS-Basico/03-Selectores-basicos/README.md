@@ -10,7 +10,7 @@
 4. Selector de clase — Teoría + Práctica ✅
 5. Desafío de Maestría — Maestría del selector de clase ✅
 6. Selector de ID — Teoría + Práctica ✅
-7. Desafío de Maestría — Maestría del selector de ID
+7. Desafío de Maestría — Maestría del selector de ID ✅
 8. Selectores de grupo — Teoría + Práctica
 9. Desafío de Maestría — Maestría de selectores de grupo
 10. Selector universal — Teoría + Práctica
