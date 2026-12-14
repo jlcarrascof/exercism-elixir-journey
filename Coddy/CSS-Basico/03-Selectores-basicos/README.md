@@ -8,7 +8,7 @@
 2. Selector de tipo — Teoría + Práctica ✅
 3. Desafío de Maestría — Maestría del selector de tipo ✅
 4. Selector de clase — Teoría + Práctica ✅
-5. Desafío de Maestría — Maestría del selector de clase
+5. Desafío de Maestría — Maestría del selector de clase ✅
 6. Selector de ID — Teoría + Práctica
 7. Desafío de Maestría — Maestría del selector de ID
 8. Selectores de grupo — Teoría + Práctica
