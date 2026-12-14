@@ -1,6 +1,6 @@
 # Capítulo 3: Selectores básicos
 
-3/7 desafíos principales completados (43%). Las maestrías se registran aparte.
+4/7 desafíos principales completados (57%). Las maestrías se registran aparte.
 
 ## Temario
 
@@ -9,7 +9,7 @@
 3. Desafío de Maestría — Maestría del selector de tipo ✅
 4. Selector de clase — Teoría + Práctica ✅
 5. Desafío de Maestría — Maestría del selector de clase ✅
-6. Selector de ID — Teoría + Práctica
+6. Selector de ID — Teoría + Práctica ✅
 7. Desafío de Maestría — Maestría del selector de ID
 8. Selectores de grupo — Teoría + Práctica
 9. Desafío de Maestría — Maestría de selectores de grupo
