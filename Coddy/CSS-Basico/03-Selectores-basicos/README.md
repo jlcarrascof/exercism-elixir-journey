@@ -6,7 +6,7 @@
 
 1. Introducción a los selectores — Teoría + Práctica ✅
 2. Selector de tipo — Teoría + Práctica ✅
-3. Desafío de Maestría — Maestría del selector de tipo
+3. Desafío de Maestría — Maestría del selector de tipo ✅
 4. Selector de clase — Teoría + Práctica
 5. Desafío de Maestría — Maestría del selector de clase
 6. Selector de ID — Teoría + Práctica
