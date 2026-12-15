@@ -1,6 +1,6 @@
 # Capítulo 1: La primera alerta
 
-8/8 temas completados (100%). En progreso.
+8/8 temas completados (100%). Capítulo completado.
 
 ## Temario
 
@@ -13,4 +13,4 @@
 7. De vuelta por más — Desafío
 8. Simulacro en vivo: hora punta de la tarde — Desafío
 
-Trofeo de Capítulo
+Trofeo de Capítulo ✅
