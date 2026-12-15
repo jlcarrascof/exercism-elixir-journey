@@ -1,12 +1,12 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-12-06
+Última actualización: 2026-12-14
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
 | 1 | Go-Basico | 2026-09-26 | 2026-12-04 | Capítulo 10 (Arrays): 6 desafíos completados, Cap. 11 Slices (9 desafíos con trofeo) completado, Cap. 12 Mapas creado vacío (0/10) |
-| 2 | HTML | 2026-10-23 | 2026-11-20 | Capítulo 02 (Texto y formato) completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas creado vacío |
-| 3 | CSS-Basico | 2026-10-25 | 2026-11-25 | Capítulo 02 (Cómo añadir CSS) completado (7 desafíos), Cap. 03 Selectores básicos creado vacío |
+| 2 | HTML | 2026-10-23 | 2026-12-07 | Cap. 02 Texto y formato completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas completado (4 desafíos con trofeo y 3 desafíos de maestría), Cap. 04 Tarjeta de receta creado vacío (0/4) |
+| 3 | CSS-Basico | 2026-10-25 | 2026-12-14 | Cap. 02 Cómo añadir CSS completado (7 desafíos), Cap. 03 Selectores básicos completado (7 desafíos, maestrías y trofeo), Cap. 04 Fundamentos del texto creado vacío (0/8) |
 | 4 | Php-Basico | 2026-11-07 | 2026-11-28 | Capítulos 01, 02 y 03 (Operadores básicos, 8 desafíos con trofeo) completados. Cap. 04 Operadores de comparación y lógicos creado |
 | 5 | Rust-Basico | 2026-11-10 | 2026-11-29 | Capítulo 01 (4 desafíos), Capítulo 02 (Variables Parte 1, 5 desafíos con trofeo) completados. Cap. 03 Variables Parte 2 creado |
 | 6 | Ruby-Basico | 2026-09-26 | 2026-12-06 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados completado (4 desafíos con trofeo): slicing con rangos, slicing con índices, operadores de arrays y método Include? Cap. 14 Hashes creado vacío (0/6) |
@@ -15,8 +15,12 @@
 | 9 | Solidity | 2026-11-14 | 2026-12-01 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-12-03 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo) completado, Cap. 04 Node asíncrono creado vacío (0/11) |
 | 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
-| 12 | C-Basico | 2026-11-20 | 2026-11-20 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables creado vacío |
+| 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables completado (11 desafíos principales y 3 de maestría), Cap. 03 Operadores creado vacío (0/9) |
+| 13 | TypeScript | 2026-12-10 | 2026-12-10 | Cap. 01 Primeros pasos con TS completado (5/5 temas, 100%); Cap. 02 Tipos fundamentales creado vacío (0/7) |
+| 14 | SQL | 2026-12-10 | 2026-12-12 | Cap. 01 Introducción completado (4/4 temas con trofeo, 4 queries); Cap. 02 Condiciones completado (7 desafíos principales y 5 de maestría); Cap. 03 Formato de retorno específico creado (0/6, 0%) |
+| 15 | Ciberseguridad-Nivel-I | 2026-12-10 | 2026-12-14 | Cap. 01 La primera alerta completado (8/8 temas, 100%, con trofeo); Cap. 02 Phishing creado vacío (0/5 temas, 0%) |
 
 **Notas:**
+- Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-02`.
 - HTML, CSS-Basico, JavaScript-Basico, Python-Intermedio y C-Basico actualizados activamente en noviembre de 2026.
 - JavaScript-Basico: Capítulo 05 completado con trofeo (2026-11-24).

@@ -1,3 +1,3 @@
 # Capítulo 2: Variables
 
-0/11 desafíos completados. Pendiente para la próxima sesión.
+11/11 desafíos completados. Capítulo completado.

@@ -1,0 +1,1 @@
+SELECT DISTINCT coin FROM sales;
