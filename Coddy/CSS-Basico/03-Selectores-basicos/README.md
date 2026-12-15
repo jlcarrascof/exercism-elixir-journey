@@ -14,7 +14,7 @@
 8. Selectores de grupo — Teoría + Práctica ✅
 9. Desafío de Maestría — Maestría de selectores de grupo ✅
 10. Selector universal — Teoría + Práctica ✅
-11. Desafío de Maestría — Maestría del selector universal
+11. Desafío de Maestría — Maestría del selector universal ✅
 12. Desafío de selección — Desafío
 
 Trofeo de Capítulo
