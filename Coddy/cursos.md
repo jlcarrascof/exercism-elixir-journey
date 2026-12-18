@@ -1,6 +1,6 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-12-16
+Última actualización: 2026-12-17
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
@@ -21,6 +21,6 @@
 | 15 | Ciberseguridad-Nivel-I | 2026-12-10 | 2026-12-14 | Cap. 01 La primera alerta completado (8/8 temas, 100%, con trofeo); Cap. 02 Phishing creado vacío (0/5 temas, 0%) |
 
 **Notas:**
-- Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-02`.
+- Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-03`.
 - HTML, CSS-Basico, JavaScript-Basico, Python-Intermedio y C-Basico actualizados activamente en noviembre de 2026.
 - JavaScript-Basico: Capítulo 05 completado con trofeo (2026-11-24) y Capítulo 06 E/S Básica completado con trofeo (2026-12-16).
