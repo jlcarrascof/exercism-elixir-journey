@@ -1,6 +1,6 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-12-17
+Última actualización: 2026-12-18
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
@@ -12,7 +12,7 @@
 | 6 | Ruby-Basico | 2026-09-26 | 2026-12-06 | Cap. 12 Iterar sobre colecciones completado (4 desafíos con trofeo). Cap. 13 Arrays Avanzados completado (4 desafíos con trofeo): slicing con rangos, slicing con índices, operadores de arrays y método Include? Cap. 14 Hashes creado vacío (0/6) |
 | 7 | Python-Intermedio | 2026-09-26 | 2026-12-15 | Cap. 12 Manejo básico de errores completado (3 desafíos con trofeo). Cap. 13 Sistema de Gestión de Inventarios creado vacío (0/5) |
 | 8 | JavaScript-Basico | 2026-11-05 | 2026-12-16 | Capítulo 05 (Toma de decisiones) completado (7 desafíos con trofeo), Cap. 06 E/S Básica completado (6/6 con trofeo: salida, salida con variables, conversión de tipos partes 1 y 2, resumen hasta 120 y verdadero o falso), Cap. 07 Calculadora para dividir la cuenta creado vacío (0/4) |
-| 9 | Solidity | 2026-11-14 | 2026-12-17 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts. Cap. 03 Aritmética creado (0/5) |
+| 9 | Solidity | 2026-11-14 | 2026-12-18 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts. Cap. 03 Aritmética completado (5 desafíos con trofeo). Cap. 04 Decisiones creado (0/5) |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-12-03 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo) completado, Cap. 04 Node asíncrono creado vacío (0/11) |
 | 11 | React | 2026-11-14 | 2026-12-06 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo) completado, Cap. 04 Props creado vacío (0/6) |
 | 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables completado (11 desafíos principales y 3 de maestría), Cap. 03 Operadores creado vacío (0/9) |
