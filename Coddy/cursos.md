@@ -19,7 +19,7 @@
 | 13 | TypeScript | 2026-12-10 | 2026-12-10 | Cap. 01 Primeros pasos con TS completado (5/5 temas, 100%); Cap. 02 Tipos fundamentales creado vacío (0/7) |
 | 14 | SQL | 2026-12-10 | 2026-12-12 | Cap. 01 Introducción completado (4/4 temas con trofeo, 4 queries); Cap. 02 Condiciones completado (7 desafíos principales y 5 de maestría); Cap. 03 Formato de retorno específico creado (0/6, 0%) |
 | 15 | Ciberseguridad-Nivel-I | 2026-12-10 | 2026-12-14 | Cap. 01 La primera alerta completado (8/8 temas, 100%, con trofeo); Cap. 02 Phishing creado vacío (0/5 temas, 0%) |
-| 16 | C++ | 2026-12-18 | 2026-12-18 | Cap. 01 Introducción completado (4/4 con trofeo) |
+| 16 | C++ | 2026-12-18 | 2026-12-18 | Cap. 01 Introducción completado (4/4 con trofeo); Cap. 02 Variables Parte 1 creado (0/6) |
 
 **Notas:**
 - Para contar los commits de la rama semanal que aún no están en `main`: `git rev-list --count main..feat/coddy-week-cp-03`.
