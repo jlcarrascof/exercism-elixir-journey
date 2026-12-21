@@ -1,6 +1,6 @@
 # Capítulo 12: Tipos compuestos - Mapas
 
-2/10 desafíos completados. Introducción a los Mapas: teoría + cuestionario (sin ejercicio).
+3/10 desafíos completados. Introducción a los Mapas: teoría + cuestionario (sin ejercicio).
 
 ## Temario
 
