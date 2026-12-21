@@ -1,6 +1,6 @@
 # Capítulo 4: Node asíncrono
 
-0/11 desafíos completados. Pendiente para la próxima sesión.
+6/11 desafíos completados. Quedan 5: Async y await, Dos lecturas independientes, Promise.all, El bucle de eventos y Temporizadores.
 
 ## Temario
 
