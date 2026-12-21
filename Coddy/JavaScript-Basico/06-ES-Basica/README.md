@@ -1,3 +1,3 @@
 # Capítulo 6: E/S Básica
 
-0/6 desafíos completados. Pendiente para la próxima sesión.
+6/6 desafíos completados. Capítulo completado con trofeo (2026-12-16).
