@@ -1,6 +1,6 @@
 # Capítulo 4: Node asíncrono
 
-8/11 desafíos completados. Quedan 3: Promise.all, El bucle de eventos y Temporizadores.
+9/11 desafíos completados. Quedan 2: El bucle de eventos y Temporizadores.
 
 ## Temario
 
