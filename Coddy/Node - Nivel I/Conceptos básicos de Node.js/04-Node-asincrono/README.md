@@ -1,6 +1,6 @@
 # Capítulo 4: Node asíncrono
 
-10/11 desafíos completados. Queda 1: Temporizadores (Proyecto) + trofeo.
+11/11 desafíos completados. Capítulo completado con trofeo.
 
 ## Temario
 
