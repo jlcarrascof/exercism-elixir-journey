@@ -4,7 +4,7 @@
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
-| 1 | Go-Basico | 2026-09-26 | 2026-12-20 | Cap. 11 Slices completado (9 desafíos con trofeo), Cap. 12 Mapas completado (10 desafíos con trofeo) |
+| 1 | Go-Basico | 2026-09-26 | 2026-12-20 | Cap. 11 Slices completado (9 desafíos con trofeo), Cap. 12 Mapas completado (10 desafíos con trofeo), Cap. 13 Structs creado vacío (0/8) |
 | 2 | HTML | 2026-10-23 | 2026-12-18 | Cap. 02 Texto y formato completado (11 desafíos con trofeo), Cap. 03 Trabajando con listas completado (4 desafíos con trofeo y 3 desafíos de maestría), Cap. 04 Tarjeta de receta completado (4 desafíos con trofeo) |
 | 3 | CSS-Basico | 2026-10-25 | 2026-12-14 | Cap. 02 Cómo añadir CSS completado (7 desafíos), Cap. 03 Selectores básicos completado (7 desafíos, maestrías y trofeo), Cap. 04 Fundamentos del texto creado vacío (0/8) |
 | 4 | Php-Basico | 2026-11-07 | 2026-12-17 | Capítulos 01, 02 y 03 (Operadores básicos, 8 desafíos con trofeo), Capítulo 04 (Operadores de comparación y lógicos, 5 desafíos con trofeo) completados. Cap. 05 Lógica condicional creado |
