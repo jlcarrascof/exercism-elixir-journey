@@ -1,6 +1,6 @@
 # Capítulo 4: Props
 
-0/6 desafíos completados.
+6/6 desafíos completados. Capítulo completado con trofeo (lección 01 solo cuestionario).
 
 ## Temario
 
