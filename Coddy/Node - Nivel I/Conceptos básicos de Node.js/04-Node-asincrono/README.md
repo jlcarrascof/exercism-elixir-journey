@@ -1,6 +1,6 @@
 # Capítulo 4: Node asíncrono
 
-0/11 desafíos completados. Pendiente para la próxima sesión.
+11/11 desafíos completados. Capítulo completado con trofeo.
 
 ## Temario
 
