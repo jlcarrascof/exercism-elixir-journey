@@ -1,6 +1,6 @@
 # Tabla de Actualizaciones de Cursos - Coddy
 
-Última actualización: 2026-12-25
+Última actualización: 2026-12-28
 
 | # | Curso / Carpeta | Primera actualización | Última actualización | Estado |
 |---|-----------------|----------------------|---------------------|--------|
@@ -15,7 +15,7 @@
 | 9 | Solidity | 2026-11-14 | 2026-12-18 | Cap. 01 (3 desafíos), Cap. 02 (7 main + 4 mastery = 11 challenges) completado, 1er lugar leaderboard 1126 pts. Cap. 03 Aritmética completado (5 desafíos con trofeo). Cap. 04 Decisiones creado (0/5) |
 | 10 | Node - Nivel I | 2026-11-08 | 2026-12-20 | Cap. 01 (6 desafíos), Cap. 02 Modulos (4 desafíos), Cap. 03 Archivos (6 desafíos con trofeo), Cap. 04 Node asíncrono completado (11 desafíos con trofeo), Cap. 05 Eventos creado vacío (0/4) |
 | 11 | React | 2026-11-14 | 2026-12-25 | Cap. 01 (5 desafíos), Cap. 02 Expresiones JSX (5 desafíos), Cap. 03 Componentes (4 desafíos con trofeo), Cap. 04 Props completado (6 temas con trofeo, lección 01 solo cuestionario), Cap. 05 Estado y eventos creado vacío (0/6) |
-| 12 | C-Basico | 2026-11-20 | 2026-12-09 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables completado (11 desafíos principales y 3 de maestría), Cap. 03 Operadores creado vacío (0/9) |
+| 12 | C-Basico | 2026-11-20 | 2026-12-28 | Capítulo 01 (Introducción) completado (3 desafíos + cuestionario con trofeo), Cap. 02 Variables completado (11 desafíos principales y 3 de maestría), Cap. 03 Operadores completado (11 desafíos con trofeo, 2 de maestría), Cap. 04 Control de flujo creado vacío (0/7) |
 | 13 | TypeScript | 2026-12-10 | 2026-12-25 | Cap. 01 Primeros pasos con TS completado (5/5 temas, 100%); Cap. 02 Tipos fundamentales completado (7/7 temas con trofeo + 5 maestrías); Cap. 03 Arrays y Tuplas creado vacío (0/9) |
 | 14 | SQL | 2026-12-10 | 2026-12-12 | Cap. 01 Introducción completado (4/4 temas con trofeo, 4 queries); Cap. 02 Condiciones completado (7 desafíos principales y 5 de maestría); Cap. 03 Formato de retorno específico creado (0/6, 0%) |
 | 15 | Ciberseguridad-Nivel-I | 2026-12-10 | 2026-12-14 | Cap. 01 La primera alerta completado (8/8 temas, 100%, con trofeo); Cap. 02 Phishing creado vacío (0/5 temas, 0%) |
